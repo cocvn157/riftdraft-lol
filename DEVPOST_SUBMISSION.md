@@ -22,3 +22,8 @@ Modern pro League of Legends Bo5 series under **Fearless Draft** lock out 20–4
 
 ## Built With
 React 19, TypeScript 5.7, Vite 6, Vitest 3, React Testing Library, Lucide React, JetBrains WebStorm & Junie guidelines.
+
+## Links
+- **GitHub Repository:** https://github.com/cocvn157/riftdraft-lol
+- **Live Interactive Demo (GitHub Pages):** https://cocvn157.github.io/riftdraft-lol/
+- **HD Demo Video (Direct CDN):** https://cdn.jsdelivr.net/gh/cocvn157/riftdraft-lol@c8d8ca33a362be4079c019ceb3331b357d703003/riftdraft-lol-demo.mp4

@@ -22,6 +22,10 @@ Built for **Cloud9 × JetBrains: Sky's The Limit Hackathon 2026** (Category 2: L
 - React 19 + TypeScript 5.7 (`strict: true`) + Vite 6 (`base: './'`)
 - Vitest 3 + React Testing Library 16 + Lucide React
 
+## Live Links
+- **Live App:** https://cocvn157.github.io/riftdraft-lol/
+- **Demo Video:** https://cdn.jsdelivr.net/gh/cocvn157/riftdraft-lol@c8d8ca33a362be4079c019ceb3331b357d703003/riftdraft-lol-demo.mp4
+
 ## Commands
 ```bash
 npm install
